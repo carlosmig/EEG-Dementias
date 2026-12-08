@@ -47,7 +47,7 @@ JR.p = 220 * np.ones(JR.nnodes) #inputs for individual nodes
 #Plasticity
 JR.plasticity_on = 1 #1: activated, 0: disabled
 JR.target = 2.5 * np.ones(JR.nnodes) #target firing rate in Hz
-JR.tau_p = 2 #time constant for plasticity (in seconds)
+JR.tau_C4 = 2 #time constant for plasticity (in seconds)
 
 #Global coupling
 JR.K = 0.32
